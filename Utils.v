@@ -1446,7 +1446,7 @@ Proof.
     + simpl. exact Heq.
     + reflexivity.
     + exact Hconv.
-Admitted. (* Makes my vscode crash *)
+Qed. 
 
 Lemma subst_cong :
   forall {Γ A B B' a b},
@@ -2984,7 +2984,7 @@ Proof.
     + simpl. exact Heq.
     + reflexivity.
     + exact Hconv.
-Admitted. (* Makes my vscode crash*)
+Qed.
 
 Lemma r_subst_cong :
   forall {Γ A B B' a b},
